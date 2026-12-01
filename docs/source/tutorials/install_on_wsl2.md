@@ -41,11 +41,11 @@ Myria3D requires the latest Linux distros to work properly. That's why it's impo
 
         git clone https://github.com/IGNF/myria3d.git
 
-   After it's done, navigate to the `environment.yml` file. You might need to make couple of changes here before installing the libararies.
+   After it's done, navigate to the `environment.yml` file. You might need to make couple of changes here before installing the libraries.
 
 2. Check the cuda version of your Windows system. You can find it easily by running ``nvidia-smi`` in your Windows command prompt.
-    - If the cuda version is 11.3.1 (or the same version stated in the environemnt.yml file), then you can carry on with the installation process without changing anything.
-    - If the cuda version is something else, then you need to cross-check with [this repository](https://data.pyg.org/whl/) if it is supported. At the time of writing this documentation, cuda 9.2, 10.0, 10.1, 10.2, 11.1, 11.3, 11.5, 11.6, 11.7 these versions have corresonding PyG (PyTorch Geometric) libraries to run Myria3D.
+    - If the cuda version is 11.3.1 (or the same version stated in the environment.yml file), then you can carry on with the installation process without changing anything.
+    - If the cuda version is something else, then you need to cross-check with [this repository](https://data.pyg.org/whl/) if it is supported. At the time of writing this documentation, cuda 9.2, 10.0, 10.1, 10.2, 11.1, 11.3, 11.5, 11.6, 11.7 these versions have corresponding PyG (PyTorch Geometric) libraries to run Myria3D.
         - If your cuda version is supported, then follow the next steps, otherwise install a driver version that is supported. You can check [here](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#id4) which driver version is required for the cuda version you need, then also check if that is supported by your GPU model.
         - After you figured out and installed the compatible driver on your windows machine, you need to change the cuda version in the environment.yml file as well.
         - Comment out the following line, as we are using WSL, we should not install the nvidia driver.
@@ -55,7 +55,7 @@ Myria3D requires the latest Linux distros to work properly. That's why it's impo
 
                 - --extra-index-url https://download.pytorch.org/whl/cu113
 
-                Wheels for torch-geometric optionnal dependencies
+                Wheels for torch-geometric optional dependencies
                 - https://data.pyg.org/whl/torch-1.11.0+cu113/torch_cluster-1.6.0-cp39-cp39-linux_x86_64.whl
                 - https://data.pyg.org/whl/torch-1.11.0+cu113/torch_scatter-2.0.9-cp39-cp39-linux_x86_64.whl
                 - https://data.pyg.org/whl/torch-1.11.0+cu113/torch_sparse-0.6.14-cp39-cp39-linux_x86_64.whl

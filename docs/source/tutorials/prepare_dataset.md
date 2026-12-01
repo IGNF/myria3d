@@ -10,8 +10,8 @@ The loading function is designed for the French Lidar HD data provided by IGN (s
 
 Customization: If you use a different classification (e.g. additional classes), you will need to create a `dataset_description` configuration (similar to `configs/dataset_description/20220607_151_dalles_proto.yaml`).
 
-Additionnaly, you can control cloud sampling parameters via two configurations:
-- `configs/datamodule/transforms/preparations/points_budget.yaml`: (defaut) allows variable cloud size within lower and higher boundaries.
+Additionally, you can control cloud sampling parameters via two configurations:
+- `configs/datamodule/transforms/preparations/points_budget.yaml`: (default) allows variable cloud size within lower and higher boundaries.
 - `configs/datamodule/transforms/preparations/fixed_num_points.yaml`: (alternative) samples all clouds to a fixed size, allowing for duplicated points.
 
 
