@@ -3,9 +3,9 @@
 Refer to the tutorials ([Linux](./install_on_linux.md), [Windows](./install_on_wsl2.md)) for installation instructions.
 
 To run inference, you will need:
-- A source cloud point in LAS format on which to infer classes and probabilites. Sample data from the French "Lidar HD" project can be downloaded at [this address](https://geoservices.ign.fr/lidarhd).
+- A source cloud point in LAS format on which to infer classes and probabilities. Sample data from the French "Lidar HD" project can be downloaded at [this address](https://geoservices.ign.fr/lidarhd).
 - A checkpoint of a trained lightning module implementing model logic (class `myria3d.models.model.Model`)
-- A minimal yaml configuration specifying parameters. We use [hydra](https://hydra.cc/) to manage configurations, and this yaml results from the model training. The `datamodule` and `model` parameters groups must match dataset characteristics and model training settings.  The `predict` parameters group specifies path to models and data as well as batch size (N=50 works well, the larger the faster) and use of gpu (optionnal). For hints on what to modify, see the `experiment/predict.yaml` file.
+- A minimal yaml configuration specifying parameters. We use [hydra](https://hydra.cc/) to manage configurations, and this yaml results from the model training. The `datamodule` and `model` parameters groups must match dataset characteristics and model training settings.  The `predict` parameters group specifies path to models and data as well as batch size (N=50 works well, the larger the faster) and use of gpu (optional). For hints on what to modify, see the `experiment/predict.yaml` file.
 
 > **A default model and its configuration are embedded directly in code under folder `trained_model_assets`.** They are expected to always be compatible with the code base, and updated as needed in case of e.g. change of configuration format or model implementation.
 
@@ -29,11 +29,11 @@ python run.py task.task_name=predict --help
 ```
 
 Note that `predict.src_las` may be any valid glob pattern (e.g. `/path/to/multiple_files/*.las`), in order to **predict on multiple files successively**.
-If the lidar file doesn't specify an EPSG in its meatadata, it HAS TO BE be specified with `datamodule.epsg=...`
+If the lidar file doesn't specify an EPSG in its metadata, it HAS TO BE specified with `datamodule.epsg=...`
 
 ## Run inference from sources
 
-In case you want to swicth to package-based inference, you will need to comment out the parameters that depends on local environment variables such as logger credentials and training data directory. You can do so by making a copy of your configuration file and commenting out the lines containing `oc.env` logic.
+In case you want to switch to package-based inference, you will need to comment out the parameters that depends on local environment variables such as logger credentials and training data directory. You can do so by making a copy of your configuration file and commenting out the lines containing `oc.env` logic.
 
 ## Run inference from within a docker image
 
@@ -43,7 +43,7 @@ A docker image encapsulating the virtual environment and application sources can
 
 To run inference:
 - Mount the needed volumes with the `-v` option.
-- Always set `--ipc=host` to allow multithreading (used in pytorch dataloader, as mentionned in [Pytorch's README](https://github.com/pytorch/pytorch#using-pre-built-images)).
+- Always set `--ipc=host` to allow multithreading (used in pytorch dataloader, as mentioned in [Pytorch's README](https://github.com/pytorch/pytorch#using-pre-built-images)).
 - Increase the shared memory with `--shm-size=2gb` (which should be enough for 1km*1km point French "Lidar HD" clouds).
 - Set `--gpus=all` to make gpus visible to the container if available.
 
