@@ -7,6 +7,6 @@ Although the library can be easily extended with new neural network architecture
 
 Myria3D is built upon [PyTorch](https://pytorch.org/). It keeps the standard data format
 from [Pytorch-Geometric](https://pytorch-geometric.readthedocs.io/).
-Its structure was bootstraped from [this code template](https://github.com/ashleve/lightning-hydra-template),
+Its structure was bootstrapped from [this code template](https://github.com/ashleve/lightning-hydra-template),
 which heavily relies on [Hydra](https://hydra.cc/) and [Pytorch-Lightning](https://github.com/PyTorchLightning/pytorch-lightning) to
 enable flexible and rapid iterations of deep learning experiments.

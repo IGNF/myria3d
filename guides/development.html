@@ -35,10 +35,10 @@
             
   <section id="developer-s-guide">
 <h1>Developer’s guide<a class="headerlink" href="#developer-s-guide" title="Link to this heading">¶</a></h1>
-<section id="code-versionning">
-<h2>Code versionning<a class="headerlink" href="#code-versionning" title="Link to this heading">¶</a></h2>
-<p>Package version follows semantic versionning conventions and is defined in <code class="docutils literal notranslate"><span class="pre">myria3d._version.py</span></code>.</p>
-<p>Releases are created when new high-level functionnality are implemented (e.g. a new step in the production process), with a documentation role. A <code class="docutils literal notranslate"><span class="pre">prod-release-tag</span></code> is created that tracks an <em>arbitrary</em> commit, and serves as a mean to make a few models, model card, and config accessible via its associated <a class="reference external" href="https://github.com/IGNF/myria3d/releases/tag/prod-release-tag">release</a>.</p>
+<section id="code-versioning">
+<h2>Code versioning<a class="headerlink" href="#code-versioning" title="Link to this heading">¶</a></h2>
+<p>Package version follows semantic versioning conventions and is defined in <code class="docutils literal notranslate"><span class="pre">myria3d._version.py</span></code>.</p>
+<p>Releases are created when new high-level functionalities are implemented (e.g. a new step in the production process), with a documentation role. A <code class="docutils literal notranslate"><span class="pre">prod-release-tag</span></code> is created that tracks an <em>arbitrary</em> commit, and serves as a mean to make a few models, model card, and config accessible via its associated <a class="reference external" href="https://github.com/IGNF/myria3d/releases/tag/prod-release-tag">release</a>.</p>
 </section>
 <section id="tests">
 <h2>Tests<a class="headerlink" href="#tests" title="Link to this heading">¶</a></h2>
@@ -50,15 +50,15 @@ python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> <
 </section>
 <section id="continuous-integration-ci">
 <h2>Continuous Integration (CI)<a class="headerlink" href="#continuous-integration-ci" title="Link to this heading">¶</a></h2>
-<p>New features are developped in ad-hoc branches (e.g. <code class="docutils literal notranslate"><span class="pre">2023MMDD-Feature-Name</span></code>).</p>
+<p>New features are developed in ad-hoc branches (e.g. <code class="docutils literal notranslate"><span class="pre">2023MMDD-Feature-Name</span></code>).</p>
 <p>CI tests are run for push and pull request on the <code class="docutils literal notranslate"><span class="pre">main</span></code> branche. The workflow builds a docker image, runs linting, and tests the code.</p>
 </section>
 <section id="continuous-delivery-cd">
 <h2>Continuous Delivery (CD)<a class="headerlink" href="#continuous-delivery-cd" title="Link to this heading">¶</a></h2>
 <p>In case of push / accepted merge to the <code class="docutils literal notranslate"><span class="pre">main</span></code> branch, and if the CI workflow is successful (i.e. docker build is complete, tests pass, and code is PEP8 compliant), a docker image is pushed to an in-house Nexus image repository.</p>
-<p>Additionnaly, images may be built for feature branches, for further testings / staging. Details are in workflow <code class="docutils literal notranslate"><span class="pre">cicd.yaml</span></code>.</p>
+<p>Additionally, images may be built for feature branches, for further testings / staging. Details are in workflow <code class="docutils literal notranslate"><span class="pre">cicd.yaml</span></code>.</p>
 <p>See [../tutorials/use.md] for how to leverage such image to run the app.</p>
-<p>Additionnaly, pushes on the <code class="docutils literal notranslate"><span class="pre">main</span></code> branch build this library documentation, which is hosted on Github pages.</p>
+<p>Additionally, pushes on the <code class="docutils literal notranslate"><span class="pre">main</span></code> branch build this library documentation, which is hosted on Github pages.</p>
 </section>
 </section>
 

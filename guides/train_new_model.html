@@ -65,7 +65,7 @@ To overfit on a single batch for 30 epochs, run:</p>
 <section id="optimized-learning-rate">
 <h3>Optimized learning rate<a class="headerlink" href="#optimized-learning-rate" title="Link to this heading">¶</a></h3>
 <p>Pytorch Lightning support au <a class="reference external" href="https://pytorch-lightning.readthedocs.io/en/stable/common/trainer.html#auto-lr-find">automated learning rate finder</a>, by means of an Learning Rate-range test (see section 3.3 in <a class="reference external" href="https://arxiv.org/pdf/1506.01186.pdf">this paper</a> for reference).
-You can perfom this automatically before training by setting <code class="docutils literal notranslate"><span class="pre">task.auto_lr_find=true</span></code> when calling training on your dataset. The best learning rate will be logged and results saved as an image, so that you do not need to perform this test more than once.</p>
+You can perform this automatically before training by setting <code class="docutils literal notranslate"><span class="pre">task.auto_lr_find=true</span></code> when calling training on your dataset. The best learning rate will be logged and results saved as an image, so that you do not need to perform this test more than once.</p>
 </section>
 <section id="multi-gpus">
 <h3>Multi-GPUs<a class="headerlink" href="#multi-gpus" title="Link to this heading">¶</a></h3>
@@ -86,7 +86,7 @@ trainer.gpus<span class="o">={</span><span class="m">0</span><span class="w"> </
 </pre></div>
 </div>
 <p>Arguments <code class="docutils literal notranslate"><span class="pre">config-path</span></code> and <code class="docutils literal notranslate"><span class="pre">config-name</span></code> means you are using the saved configuration from your training, which contains the path to the prepared HDF5 dataset.</p>
-<p>If you are using defaut configurations, you can call test using a custom experiment:</p>
+<p>If you are using default configurations, you can call test using a custom experiment:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>run.py<span class="w"> </span><span class="nv">experiment</span><span class="o">=</span><span class="nb">test</span>
 </pre></div>
 </div>

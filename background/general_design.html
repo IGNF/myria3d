@@ -40,7 +40,7 @@
 <h2>Model should be fast, performant, and practical<a class="headerlink" href="#model-should-be-fast-performant-and-practical" title="Link to this heading">¶</a></h2>
 <p><strong>Situation</strong>:</p>
 <ul class="simple">
-<li><p>Since the seminal PointNet architecture [<a class="reference external" href="https://arxiv.org/abs/1612.00593">Qi 2016</a>] and the later [<a class="reference external" href="https://arxiv.org/abs/1706.02413">PointNet++</a>], there were many attempts to improve these architecture which operate direcly on point clouds in a hierarchical fashion.</p></li>
+<li><p>Since the seminal PointNet architecture [<a class="reference external" href="https://arxiv.org/abs/1612.00593">Qi 2016</a>] and the later [<a class="reference external" href="https://arxiv.org/abs/1706.02413">PointNet++</a>], there were many attempts to improve these architecture which operate directly on point clouds in a hierarchical fashion.</p></li>
 <li><p>Our main requirements are:</p>
 <ol class="arabic simple">
 <li><p>Speed of inference, in order to operate at a national scale.</p></li>
@@ -75,7 +75,7 @@
 </ul>
 <p><strong>Next Steps</strong>:</p>
 <ul class="simple">
-<li><p>Starting with V3 we implement our own version of RandLA-Net. Using the capabilities of pytorch-geometric, it accepts variable size point clouds, and also follows the authors paper more closely. We also contribute it to the pytorch-geometric community (see this <a class="reference external" href="https://github.com/pyg-team/pytorch_geometric/pull/5117">pull request</a>) and benefit from their feedback. We are in the process of specifying a configuration and transforms to use fuller point clouds, taking into account memory limitations. If this works, this will become the defaut.</p></li>
+<li><p>Starting with V3 we implement our own version of RandLA-Net. Using the capabilities of pytorch-geometric, it accepts variable size point clouds, and also follows the authors paper more closely. We also contribute it to the pytorch-geometric community (see this <a class="reference external" href="https://github.com/pyg-team/pytorch_geometric/pull/5117">pull request</a>) and benefit from their feedback. We are in the process of specifying a configuration and transforms to use fuller point clouds, taking into account memory limitations. If this works, this will become the default.</p></li>
 </ul>
 </section>
 <section id="speed-is-of-the-essence">

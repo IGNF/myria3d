@@ -41,9 +41,9 @@
 <p>Customization: You may want to implement your own logic (e.g. with custom, additional features) in directory <code class="docutils literal notranslate"><span class="pre">points_pre_transform</span></code>. It then needs to be referenced similarly to <code class="docutils literal notranslate"><span class="pre">lidar_hd_pre_transform</span></code>.</p>
 <p>The loading function is designed for the French Lidar HD data provided by IGN (see <a class="reference external" href="https://geoservices.ign.fr/lidarhd">the official page</a> - link in French). Note that the clouds are shared without color information, and should be colorized (RGB+Infrared) to use myria3d. The <a class="reference external" href="https://pypi.org/project/ign-pdal-tools/">open-source ign-pdal-tools library</a> is a convenient toolkit that can be used to colorize the raw clouds with IGN aerial imagery (see function ‘pdaltools.color.color(…)’).</p>
 <p>Customization: If you use a different classification (e.g. additional classes), you will need to create a <code class="docutils literal notranslate"><span class="pre">dataset_description</span></code> configuration (similar to <code class="docutils literal notranslate"><span class="pre">configs/dataset_description/20220607_151_dalles_proto.yaml</span></code>).</p>
-<p>Additionnaly, you can control cloud sampling parameters via two configurations:</p>
+<p>Additionally, you can control cloud sampling parameters via two configurations:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">configs/datamodule/transforms/preparations/points_budget.yaml</span></code>: (defaut) allows variable cloud size within lower and higher boundaries.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">configs/datamodule/transforms/preparations/points_budget.yaml</span></code>: (default) allows variable cloud size within lower and higher boundaries.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">configs/datamodule/transforms/preparations/fixed_num_points.yaml</span></code>: (alternative) samples all clouds to a fixed size, allowing for duplicated points.</p></li>
 </ul>
 </section>
