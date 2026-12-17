@@ -1,4 +1,8 @@
 # CHANGELOG
+
+## Not yet released
+- Conda environment: remove anaconda channel
+
 ## 3.10.0
 - Add config to handle 100 m x 100 m patches
 

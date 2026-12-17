@@ -7,7 +7,7 @@ channels:
   - pyg
   - comet_ml
   - conda-forge
-  - anaconda
+  - nodefaults
 dependencies:
   - python=3.12
   - pip
